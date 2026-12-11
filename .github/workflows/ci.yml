@@ -1,0 +1,20 @@
+name: Mobile & Multi-Modal Agent QE Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  mobile-qe-suite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Days 1-7 Offline Test Suites & CI Gate
+        run: |
+          chmod +x run_all.sh
+          ./run_all.sh

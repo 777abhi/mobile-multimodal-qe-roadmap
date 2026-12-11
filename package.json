@@ -1,0 +1,15 @@
+{
+  "name": "mobile-multimodal-qe-roadmap",
+  "private": true,
+  "scripts": {
+    "test": "./run_all.sh",
+    "test:day1": "PYTHONPATH=. python3 -m unittest discover -s day-1-vision-grounding",
+    "test:day2": "PYTHONPATH=. python3 -m unittest discover -s day-2-gestures-biometrics",
+    "test:day3": "PYTHONPATH=. python3 -m unittest discover -s day-3-vision-action-loops",
+    "test:day4": "PYTHONPATH=. python3 -m unittest discover -s day-4-thermal-network-profiles",
+    "test:day5": "PYTHONPATH=. python3 -m unittest discover -s day-5-semantic-visual-regression",
+    "test:day6": "PYTHONPATH=. python3 -m unittest discover -s day-6-offline-crdt-sync",
+    "test:day7": "PYTHONPATH=. python3 -m unittest discover -s day-7-device-farm-ci-gate && python3 day-7-device-farm-ci-gate/gate.py",
+    "gate": "python3 day-7-device-farm-ci-gate/gate.py"
+  }
+}

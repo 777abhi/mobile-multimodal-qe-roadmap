@@ -1,0 +1,13 @@
+{
+  "decision": "PASS",
+  "grounding_accuracy": 1.0,
+  "gesture_lifecycle_pass": true,
+  "vision_loop_pass": true,
+  "device_profile_pass": true,
+  "semantic_visual_pass": true,
+  "offline_crdt_converged": true,
+  "crash_free_rate_pct": 99.875,
+  "total_shards": 3,
+  "symbolicated_crashes": [],
+  "blocking_reasons": []
+}
